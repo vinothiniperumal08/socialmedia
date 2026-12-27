@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Circle Social Media</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h2>Circle.</h2>
+
+    <button onclick="showLogin()">
+        Login
+    </button>
+</header>
+
+<section class="container">
+
+    <h1>Welcome to Circle</h1>
+    <p>Connect with your friends.</p>
+
+    <div class="post-box">
+        <h3>Create a Post</h3>
+
+        <textarea id="postText"
+          placeholder="What's happening?"></textarea>
+
+        <button onclick="createPost()">
+            Publish
+        </button>
+    </div>
+
+    <h2>Social Feed</h2>
+
+    <div id="posts"></div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
